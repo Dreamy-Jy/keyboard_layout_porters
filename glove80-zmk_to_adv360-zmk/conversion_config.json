@@ -1,0 +1,45 @@
+{
+  "convert_layers": [
+    // find via (?<=^\s{8})layer_[A-Za-z]+(?=\s\{)
+    "layer_Lower",
+    "layer_Gaming",
+    "layer_Cursor",
+    "layer_Mouse",
+    "layer_Symbol",
+    "layer_Number",
+    "layer_Function",
+    "layer_World",
+    "layer_Lower"
+    "layer_Emoji",
+  ]
+}
+
+Naming conversion function:
+fn (glove80_layer_name: String) -> {adv360_layer_name: String, adv360_display_name: String}
+Modify a Config format so you can write functions in this.
+
+Generate into a new file.
+
+Steps:
+- copy the adv360 layout
+- create a new layer with name and display name set via defined function
+
+We won't be able to transfer over the speed functions
+
+that is the data representation for the keymap?
+What test will we use? to verify?
+
+Turn the source keymap into a common zmk representation
+Check this representation.
+
+let's generate a list of valid key codes, Behaviors
+Valid Behaviors, Valid Key Codes with, Valid Behaviors
+
+
+Manual sanity check
+
+Thumb cluster translation steps?
+
+ZMK is completeily controled via config files.
+
+You need to control the keymaps, dtsi, conf
