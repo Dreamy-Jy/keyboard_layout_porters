@@ -1,3 +1,4 @@
+// ai generated
 use scraper::{Html, Selector};
 use std::collections::BTreeSet;
 
